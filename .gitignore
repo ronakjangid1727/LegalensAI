@@ -1,0 +1,19 @@
+# Ignore Python virtual environment folder
+# This is specific to your local machine and can be very large.
+backend/venv/
+
+# Ignore Python's compiled cache files
+backend/__pycache__/
+
+# CRITICAL: Ignore the file containing your secret API key
+backend/.env
+
+# CRITICAL: Ignore the file containing your Firebase service account key
+backend/serviceAccountKey.json
+
+# Ignore the massive Node.js dependency folder
+# Anyone who downloads your code can reinstall these easily.
+frontend/node_modules/
+
+# Ignore the compiled production version of your React app
+frontend/build/
